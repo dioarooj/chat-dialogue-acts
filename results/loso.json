@@ -1,0 +1,128 @@
+{
+  "majority": {
+    "accuracy": 0.4014,
+    "macro_f1": 0.0409,
+    "weighted_f1": 0.2299,
+    "per_class_f1": {
+      "Accept": 0.0,
+      "Bye": 0.0,
+      "Clarify": 0.0,
+      "Continuer": 0.0,
+      "Emotion": 0.0,
+      "Emphasis": 0.0,
+      "Greet": 0.0,
+      "Other": 0.0,
+      "Reject": 0.0,
+      "Statement": 0.5728,
+      "nAnswer": 0.0,
+      "whQuestion": 0.0,
+      "yAnswer": 0.0,
+      "ynQuestion": 0.0
+    }
+  },
+  "nb_word": {
+    "accuracy": 0.7119,
+    "macro_f1": 0.4647,
+    "weighted_f1": 0.6971,
+    "per_class_f1": {
+      "Accept": 0.2559,
+      "Bye": 0.765,
+      "Clarify": 0.1176,
+      "Continuer": 0.0588,
+      "Emotion": 0.8138,
+      "Emphasis": 0.1417,
+      "Greet": 0.8529,
+      "Other": 0.4483,
+      "Reject": 0.1762,
+      "Statement": 0.7563,
+      "nAnswer": 0.4812,
+      "whQuestion": 0.7321,
+      "yAnswer": 0.3556,
+      "ynQuestion": 0.5508
+    }
+  },
+  "logreg_word": {
+    "accuracy": 0.7622,
+    "macro_f1": 0.5614,
+    "weighted_f1": 0.7639,
+    "per_class_f1": {
+      "Accept": 0.4315,
+      "Bye": 0.7889,
+      "Clarify": 0.225,
+      "Continuer": 0.1705,
+      "Emotion": 0.8334,
+      "Emphasis": 0.5379,
+      "Greet": 0.8978,
+      "Other": 0.3265,
+      "Reject": 0.343,
+      "Statement": 0.7928,
+      "nAnswer": 0.5732,
+      "whQuestion": 0.8309,
+      "yAnswer": 0.3679,
+      "ynQuestion": 0.7404
+    }
+  },
+  "logreg_char": {
+    "accuracy": 0.7572,
+    "macro_f1": 0.545,
+    "weighted_f1": 0.7627,
+    "per_class_f1": {
+      "Accept": 0.4118,
+      "Bye": 0.7822,
+      "Clarify": 0.1224,
+      "Continuer": 0.1586,
+      "Emotion": 0.8668,
+      "Emphasis": 0.5913,
+      "Greet": 0.9109,
+      "Other": 0.3256,
+      "Reject": 0.322,
+      "Statement": 0.7831,
+      "nAnswer": 0.4267,
+      "whQuestion": 0.8167,
+      "yAnswer": 0.395,
+      "ynQuestion": 0.7173
+    }
+  },
+  "svm_word+char": {
+    "accuracy": 0.7945,
+    "macro_f1": 0.576,
+    "weighted_f1": 0.7925,
+    "per_class_f1": {
+      "Accept": 0.4665,
+      "Bye": 0.8107,
+      "Clarify": 0.1515,
+      "Continuer": 0.1742,
+      "Emotion": 0.8744,
+      "Emphasis": 0.5929,
+      "Greet": 0.9305,
+      "Other": 0.3529,
+      "Reject": 0.3322,
+      "Statement": 0.8256,
+      "nAnswer": 0.5422,
+      "whQuestion": 0.8298,
+      "yAnswer": 0.4216,
+      "ynQuestion": 0.7586
+    }
+  },
+  "svm_word+char+context": {
+    "accuracy": 0.7985,
+    "macro_f1": 0.5824,
+    "weighted_f1": 0.7948,
+    "per_class_f1": {
+      "Accept": 0.49,
+      "Bye": 0.8162,
+      "Clarify": 0.1875,
+      "Continuer": 0.155,
+      "Emotion": 0.8775,
+      "Emphasis": 0.5885,
+      "Greet": 0.925,
+      "Other": 0.3684,
+      "Reject": 0.3642,
+      "Statement": 0.8284,
+      "nAnswer": 0.5455,
+      "whQuestion": 0.8359,
+      "yAnswer": 0.4103,
+      "ynQuestion": 0.7606
+    }
+  }
+}

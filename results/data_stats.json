@@ -1,0 +1,26 @@
+{
+  "posts": 7935,
+  "labels": {
+    "Statement": 3185,
+    "Greet": 1363,
+    "Emotion": 1106,
+    "ynQuestion": 550,
+    "whQuestion": 533,
+    "Accept": 233,
+    "Bye": 195,
+    "Emphasis": 190,
+    "Continuer": 168,
+    "Reject": 159,
+    "yAnswer": 108,
+    "nAnswer": 72,
+    "Clarify": 38,
+    "Other": 35
+  },
+  "posts_per_room": {
+    "20s": 1584,
+    "30s": 612,
+    "40s": 2412,
+    "adults": 2043,
+    "teens": 1284
+  }
+}
