@@ -1,0 +1,86 @@
+{
+  "last 0 posts": {
+    "macro_f1": 0.576,
+    "responsive_acts_f1": 0.348,
+    "per_responsive_act": {
+      "Accept": 0.4665,
+      "Reject": 0.3322,
+      "yAnswer": 0.4216,
+      "nAnswer": 0.5422,
+      "Clarify": 0.1515,
+      "Continuer": 0.1742
+    }
+  },
+  "last 1 posts": {
+    "macro_f1": 0.5824,
+    "responsive_acts_f1": 0.3587,
+    "per_responsive_act": {
+      "Accept": 0.49,
+      "Reject": 0.3642,
+      "yAnswer": 0.4103,
+      "nAnswer": 0.5455,
+      "Clarify": 0.1875,
+      "Continuer": 0.155
+    }
+  },
+  "last 2 posts": {
+    "macro_f1": 0.5774,
+    "responsive_acts_f1": 0.3521,
+    "per_responsive_act": {
+      "Accept": 0.4809,
+      "Reject": 0.3455,
+      "yAnswer": 0.398,
+      "nAnswer": 0.5443,
+      "Clarify": 0.1935,
+      "Continuer": 0.1502
+    }
+  },
+  "last 3 posts": {
+    "macro_f1": 0.5754,
+    "responsive_acts_f1": 0.349,
+    "per_responsive_act": {
+      "Accept": 0.4843,
+      "Reject": 0.34,
+      "yAnswer": 0.398,
+      "nAnswer": 0.557,
+      "Clarify": 0.1639,
+      "Continuer": 0.1508
+    }
+  },
+  "last 4 posts": {
+    "macro_f1": 0.5727,
+    "responsive_acts_f1": 0.341,
+    "per_responsive_act": {
+      "Accept": 0.4843,
+      "Reject": 0.3446,
+      "yAnswer": 0.3814,
+      "nAnswer": 0.5548,
+      "Clarify": 0.1356,
+      "Continuer": 0.1452
+    }
+  },
+  "last 5 posts": {
+    "macro_f1": 0.5716,
+    "responsive_acts_f1": 0.3385,
+    "per_responsive_act": {
+      "Accept": 0.4821,
+      "Reject": 0.3401,
+      "yAnswer": 0.3795,
+      "nAnswer": 0.5478,
+      "Clarify": 0.1356,
+      "Continuer": 0.1457
+    }
+  },
+  "last post by another user": {
+    "macro_f1": 0.58,
+    "responsive_acts_f1": 0.3495,
+    "per_responsive_act": {
+      "Accept": 0.4922,
+      "Reject": 0.3642,
+      "yAnswer": 0.4041,
+      "nAnswer": 0.5526,
+      "Clarify": 0.1333,
+      "Continuer": 0.1502
+    }
+  }
+}

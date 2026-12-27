@@ -1,0 +1,250 @@
+{
+  "gold_dailydialog": {
+    "turns": 97651,
+    "dialogues": 12376,
+    "share_emotional": 0.167,
+    "share_emotional_by_act": {
+      "inform": {
+        "rate": 0.2173,
+        "ci95_by_dialogue": [
+          0.208,
+          0.2334
+        ]
+      },
+      "question": {
+        "rate": 0.0967,
+        "ci95_by_dialogue": [
+          0.0829,
+          0.1023
+        ]
+      },
+      "directive": {
+        "rate": 0.0999,
+        "ci95_by_dialogue": [
+          0.0897,
+          0.1114
+        ]
+      },
+      "commissive": {
+        "rate": 0.2598,
+        "ci95_by_dialogue": [
+          0.2383,
+          0.2738
+        ]
+      }
+    },
+    "act_vs_emotional": {
+      "cramers_v": 0.1723,
+      "p": 0.0
+    },
+    "act_vs_which_emotion": {
+      "cramers_v": 0.2452,
+      "p": 0.0,
+      "share_of_each_emotion_by_act": {
+        "happiness": {
+          "inform": 0.6065,
+          "question": 0.1156,
+          "directive": 0.1106,
+          "commissive": 0.1673
+        },
+        "surprise": {
+          "inform": 0.3095,
+          "question": 0.6136,
+          "directive": 0.0364,
+          "commissive": 0.0405
+        },
+        "sadness": {
+          "inform": 0.7023,
+          "question": 0.0498,
+          "directive": 0.0845,
+          "commissive": 0.1634
+        },
+        "anger": {
+          "inform": 0.6011,
+          "question": 0.1677,
+          "directive": 0.129,
+          "commissive": 0.1022
+        },
+        "disgust": {
+          "inform": 0.8239,
+          "question": 0.0818,
+          "directive": 0.0409,
+          "commissive": 0.0535
+        },
+        "fear": {
+          "inform": 0.6209,
+          "question": 0.1176,
+          "directive": 0.1438,
+          "commissive": 0.1176
+        }
+      },
+      "adjusted_residuals": {
+        "happiness": {
+          "inform": 9.2,
+          "question": -29.3,
+          "directive": 6.8,
+          "commissive": 12.2
+        },
+        "surprise": {
+          "inform": -24.5,
+          "question": 52.6,
+          "directive": -9.4,
+          "commissive": -13.1
+        },
+        "sadness": {
+          "inform": 8.0,
+          "question": -10.5,
+          "directive": -1.9,
+          "commissive": 1.5
+        },
+        "anger": {
+          "inform": 1.0,
+          "question": 0.2,
+          "directive": 2.9,
+          "commissive": -4.0
+        },
+        "disgust": {
+          "inform": 8.7,
+          "question": -4.1,
+          "directive": -3.6,
+          "commissive": -4.8
+        },
+        "fear": {
+          "inform": 0.9,
+          "question": -1.6,
+          "directive": 1.8,
+          "commissive": -1.0
+        }
+      }
+    },
+    "reply_emotional_by_previous_act": {
+      "inform": 0.2201,
+      "question": 0.102,
+      "directive": 0.1809,
+      "commissive": 0.2125
+    },
+    "reply_emotional_by_previous_emotional": {
+      "previous turn emotional": 0.521,
+      "previous turn neutral": 0.1155
+    },
+    "reply_emotional_by_previous_act_and_emotion": {
+      "inform": {
+        "False": 0.1402,
+        "True": 0.5557
+      },
+      "question": {
+        "False": 0.0726,
+        "True": 0.3826
+      },
+      "directive": {
+        "False": 0.1323,
+        "True": 0.6327
+      },
+      "commissive": {
+        "False": 0.1383,
+        "True": 0.4886
+      }
+    }
+  },
+  "transfer_nps_to_dailydialog": {
+    "test_turns": 7105,
+    "question": {
+      "precision": 0.8568,
+      "recall": 0.7825,
+      "f1": 0.8179
+    },
+    "question_mark_rule": {
+      "precision": 0.7921,
+      "recall": 0.9838,
+      "f1": 0.8776
+    },
+    "share_of_gold_questions_with_question_mark": 0.9838,
+    "nps_emotion_tag": {
+      "share_of_emotional_turns_tagged_Emotion": 0.0008,
+      "share_of_neutral_turns_tagged_Emotion": 0.0002,
+      "precision_for_any_emotion": 0.5
+    },
+    "nps_acts_on_dailydialog": {
+      "Statement": 0.6445,
+      "whQuestion": 0.1664,
+      "ynQuestion": 0.096,
+      "Emphasis": 0.0314,
+      "Accept": 0.017,
+      "yAnswer": 0.0148,
+      "Reject": 0.009,
+      "Continuer": 0.0073,
+      "Greet": 0.0069,
+      "nAnswer": 0.003,
+      "Bye": 0.0027,
+      "Other": 0.0006,
+      "Emotion": 0.0003,
+      "Clarify": 0.0003
+    },
+    "nps_act_by_gold_act": {
+      "commissive": {
+        "Accept": 0.047,
+        "Bye": 0.005,
+        "Clarify": 0.0,
+        "Continuer": 0.006,
+        "Emotion": 0.002,
+        "Emphasis": 0.051,
+        "Greet": 0.002,
+        "Other": 0.002,
+        "Reject": 0.012,
+        "Statement": 0.819,
+        "nAnswer": 0.006,
+        "whQuestion": 0.017,
+        "yAnswer": 0.023,
+        "ynQuestion": 0.011
+      },
+      "directive": {
+        "Accept": 0.004,
+        "Bye": 0.002,
+        "Clarify": 0.0,
+        "Continuer": 0.005,
+        "Emotion": 0.0,
+        "Emphasis": 0.022,
+        "Greet": 0.003,
+        "Other": 0.0,
+        "Reject": 0.003,
+        "Statement": 0.795,
+        "nAnswer": 0.001,
+        "whQuestion": 0.074,
+        "yAnswer": 0.003,
+        "ynQuestion": 0.088
+      },
+      "inform": {
+        "Accept": 0.02,
+        "Bye": 0.004,
+        "Clarify": 0.001,
+        "Continuer": 0.005,
+        "Emotion": 0.0,
+        "Emphasis": 0.04,
+        "Greet": 0.01,
+        "Other": 0.001,
+        "Reject": 0.013,
+        "Statement": 0.86,
+        "nAnswer": 0.004,
+        "whQuestion": 0.011,
+        "yAnswer": 0.025,
+        "ynQuestion": 0.006
+      },
+      "question": {
+        "Accept": 0.011,
+        "Bye": 0.0,
+        "Clarify": 0.0,
+        "Continuer": 0.013,
+        "Emotion": 0.0,
+        "Emphasis": 0.017,
+        "Greet": 0.005,
+        "Other": 0.0,
+        "Reject": 0.005,
+        "Statement": 0.162,
+        "nAnswer": 0.001,
+        "whQuestion": 0.513,
+        "yAnswer": 0.003,
+        "ynQuestion": 0.269
+      }
+    }
+  }
+}

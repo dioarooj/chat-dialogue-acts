@@ -1,0 +1,56 @@
+{
+  "neural, last 0 posts": {
+    "macro_f1_mean": 0.5744,
+    "macro_f1_sd": 0.0013,
+    "responsive_acts_f1_mean": 0.3241,
+    "per_act_f1_mean": {
+      "Accept": 0.4455,
+      "Bye": 0.7832,
+      "Clarify": 0.1405,
+      "Continuer": 0.19,
+      "Emotion": 0.8523,
+      "Emphasis": 0.6302,
+      "Greet": 0.9228,
+      "Other": 0.5,
+      "Reject": 0.3004,
+      "Statement": 0.8168,
+      "nAnswer": 0.4498,
+      "whQuestion": 0.8272,
+      "yAnswer": 0.4184,
+      "ynQuestion": 0.7649
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "cpu_minutes": 14.2
+  },
+  "neural, last 3 posts": {
+    "macro_f1_mean": 0.5732,
+    "macro_f1_sd": 0.0044,
+    "responsive_acts_f1_mean": 0.331,
+    "per_act_f1_mean": {
+      "Accept": 0.4605,
+      "Bye": 0.7814,
+      "Clarify": 0.1284,
+      "Continuer": 0.2172,
+      "Emotion": 0.8521,
+      "Emphasis": 0.5973,
+      "Greet": 0.9191,
+      "Other": 0.463,
+      "Reject": 0.3173,
+      "Statement": 0.8189,
+      "nAnswer": 0.4537,
+      "whQuestion": 0.8405,
+      "yAnswer": 0.4089,
+      "ynQuestion": 0.7661
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "cpu_minutes": 39.1
+  }
+}
